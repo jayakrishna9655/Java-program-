@@ -8,6 +8,7 @@
 7. Group Anagrams
 8. Longest Substring Without Repeating Characters
 9. Search Insert Position
+10. custom hash set and map
 
 # c programs
 1. short Circuit
